@@ -1,0 +1,44 @@
+ var title=[{title:"Revision: Structure and function of cellular organelles"}]
+ var questions = [{
+    question: "1.  Which option correctly identifies structure X and its functions? <br/><img src='assets/images/1.png' width='150px'>",
+    choices: ["Golgi body; site of photosynthesis", "Endoplasmatic reticulum; intracellular transport", "Mitochondrion; site of cellular respiration", "Golgi body; secretion of useful substances"],
+    correctAnswer: "Golgi body; secretion of useful substances"
+  },{
+    question: "2.  ... is an example of osmosis.",
+    choices: ["Oxygen exiting a leaf", "Carbon dioxide entering a cell", "Water leaving a vacuole", "Glucose passing through a membrane"],
+    correctAnswer: "Water leaving a vacuole"
+  }, {
+	question: "3.  The ... is not part of a mitochondrion.",
+    choices: ["crista", "thylakoid", "double membrane", "matrix"],
+    correctAnswer: "thylakoid"
+  }, {
+    question: "4.  The diagram below represents a cell membrane. The parts numbered 1 and 2 resepectively are the ... <br/><img src='assets/images/2.png' width='200px'>",
+    choices: ["hydrophilic heads and hydrophobic tails.","hydrophobic heads and hydrophilic tails.","hydrophilic tails and hydrophilic heads.","hydropholic tails and hydrophobic heads."],
+    correctAnswer: "hydrophilic heads and hydrophobic tails."
+  }, {
+    question: "5.  Which of the following statements are FALSE for animal cells? <br>(i) They have centrioles.<br>(ii) They have chloroplasts.<br>(iii) They have a cell wall.<br>(iv) They have mitochondria.",
+    choices: ["Only (i)", "Both (ii) and (iii)","Both (iii) and (iv)", "Only (ii)"],
+    correctAnswer: "Both (ii) and (iii)"
+  }, {
+    question: "6.  The cell below is specialised to perform the process of ... <br/><img src='assets/images/6.png' width='165px'>",
+    choices: ["cellular respiration.", "photosynthesis.", "protein synthesis.", "osmosis."],
+    correctAnswer: "cellular respiration."
+  }, {
+    question: "7.  When you place wilted lettuce into a bowl of water, it crisps up again. Give the option that best explains why this happens.",
+    choices: ["Water leaves the cells of the lettuce by osmosis.", "Air enters the cells of the lettuce by diffusion.", "Water enters the cells of the lettuce by osmosis.", "Water enters the cells of the lettuce by diffusion."],
+    correctAnswer: "Water enters the cells of the lettuce by osmosis."
+  }, {
+    question: "8.  The ... is made up of mainly polysaccharides.",
+    choices: ["cell membrane", "cell wall", "vacuole", "nucleus"],
+    correctAnswer: "cell wall"
+  }, {
+    question: "9.  ... are present on the rough endoplasmic reticulum, but absent on smooth endoplasmic reticulum.",
+    choices: ["Proteins", "Centrioles", "Lysosomes", "Ribosomes"],
+    correctAnswer: "Ribosomes"
+	  }, {
+    question: "10.  ... is/are not found in animal cells.",
+    choices: ["Fats", "Cellulose", "Lipids", "Glucose"],
+    correctAnswer: "Cellulose"
+  }
+  ];
+

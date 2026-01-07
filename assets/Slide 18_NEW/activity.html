@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+
+<html lang="en" xml:lang="en">
+
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /> 
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+<meta http-equiv="X-UA-Compatible" content="IE=11">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+
+<title>Function of organelles</title>
+
+<link href='http://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,600,700,300italic,400italic,600italic,700italic' rel='stylesheet' type='text/css'>
+
+<link href="css/jquery-ui/jquery-ui.css" 				rel="stylesheet" type="text/css" />
+<link href="css/jquery.jscrollpane.css" 				rel="stylesheet" type="text/css" />
+<link href="css/reset.css" 								rel="stylesheet" type="text/css" />
+<link href="css/styles.css" 							rel="stylesheet" type="text/css" />
+
+<script type="text/javascript" src="js/jquery.js"></script>
+<script type="text/javascript" src="js/jquery-ui.js"></script>
+<script type="text/javascript" src="js/jquery.ui.touch-punch.js"></script>
+<script type="text/javascript" src="js/jquery.mousewheel.js"></script>
+<script type="text/javascript" src="js/jquery.jscrollpane.js"></script>
+<script type="text/javascript" src="js/jquery.topzindex.js"></script>
+<script type="text/javascript" src="js/preloadCssImages.js"></script>
+<script type="text/javascript" src="js/main.js"></script>
+
+</head>
+
+<body>
+
+<div id="header" class="group">
+	
+	<div id="header_content">
+		<div id="obook_logo"><img src="css/img/zoom_life-sciences.png" /></div>
+		<div id="header_title">Choose the correct word/term to match the definition</div>
+		
+		<div id="header_nav" class="group">
+			<div id="help_btn" class="header_btn up">HELP</div>
+		</div>
+		
+	</div>
+	
+</div>
+
+<div id="container">
+
+	<div id="loading"></div>
+	
+	<div id="help">
+	
+		<div id="help_header">
+			<div id="help_drag"></div>
+			<div id="help_close_btn"></div>
+			<div id="help_title">Help</div>
+		</div>
+		
+		<div id="help_content">
+			<div id="help_border"></div>
+			<div id="help_content_holder" class="scroll-pane">
+				<div class="instructions">
+					<h1>Instructions</h1>
+					<p>Use the arrows to select an item.</p>
+					<p>Select the correct label from the drop-down list.</p>
+				</div>
+				<div class="buttons">
+					<h1>Buttons</h1>
+					<div class="button group">
+						<p class="icon"><img src="css/img/icon_help.svg" /></p>
+						<p class="desc">Show/hide this help screen</p>
+					</div>
+				</div>
+				<div class="instructions">
+					<h1>Viewing on a netbook screen</h1>
+					<ol>
+						<li><p>Press the <strong>F11</strong> key to enter fullscreen mode.</p></li>
+						<li><p>Press the <strong>Ctrl</strong> and <strong>-</strong> keys together to zoom out and scale the activity to fit your window.</p></li>
+						<li><p>To exit fullscreen mode press the <strong>F11</strong> key again. To exit the zoomed-out view, press the <strong>Ctrl</strong> and <strong>0</strong> keys together.</p></li>
+					</ol>
+				</div>
+				<div class="instructions">
+					<h1>Minimum system requirements</h1>
+					<p>This activity is best viewed in a current web browser that fully supports HTML5, with a minimum screen resolution of 1024 x 768.</p>
+				</div>
+				<div class="instructions">
+					<p><strong>&copy; Oxford University Press 2017</strong></p>
+				</div>
+			</div>
+		</div>
+		
+	</div>
+	
+	<div id="content">
+	
+		<div id="item_counter"></div>
+		<div id="correct_counter"></div>
+		
+		<div id="panel">
+			<div id="panel_content"></div>
+		</div>
+		
+		<div id="reset_btn">RESET ALL</div>
+		<div id="next_btn"></div>
+		<div id="prev_btn"></div>
+	
+		<div id="items">
+			<div class="item" data-target="0"><p>Outer boundary of plant and animal cells; semi-permeable membrane that controls the movement of dissolved substances in and out of cells via diffusion, osmosis and active transport </p></div>
+			<div class="item" data-target="1"><p>Regulates all cellular activities; contains genetic material (DNA)</p></div>
+			<div class="item" data-target="2"><p>Membrane that surrounds the nucleus; controls the movement of substances in and out of the nucleus</p></div>
+			<div class="item" data-target="3"><p>Allows transport of substances between the nucleus and the cytoplasm</p></div>
+			<div class="item" data-target="4"><p>Responsible for making ribosomes</p></div>
+			<div class="item" data-target="5"><p>Long strands of DNA; genetic material responsible for heredity </p></div>
+			<div class="item" data-target="6"><p>Jelly-like substance consisting of water and dissolved salts; gives the cell its shape; contains all the organelles; where chemical reactions takes place</p></div>
+			<div class="item" data-target="7"><p>Responsible for energy production; site of ATP synthesis and cellular (aerobic) respiration</p></div>
+			<div class="item" data-target="8"><p>Contains cell sap (water and dissolved substances) and plays role in digestion and excretion of cellular waste; responsible for water storage; responsible for turgor pressure in cell </p></div>
+			<div class="item" data-target="9"><p>Transport proteins throughout the cell; assist with protein and lipid synthesis</p></div>
+			<div class="item" data-target="10"><p>Collects, modifies and packages proteins for transport throughout the cell; responsible for the formation of lysosomes</p></div>
+			<div class="item" data-target="11"><p>Responsible for protein synthesis</p></div>
+			<div class="item" data-target="12"><p>Formed by Golgi body or endoplasmic reticulum; contains digestive enzymes that breaks down old cell parts and larger food molecules into smaller molecules; kills pathogens</p></div>
+			<div class="item" data-target="13"><p>Rigid outer layer of plant cells made of cellulose; gives plant cells its regular shape; supports and protects cells; completely permeable to water and most solutes</p></div>
+			<div class="item" data-target="14"><p>Contains green pigment chlorophyll; site of photosynthesis</p></div>
+		</div>
+	
+		<div id="labels">
+			<div class="label" id="0"><p>Cell membrane</p></div>
+			<div class="label" id="1"><p>Nucleus</p></div>
+			<div class="label" id="2"><p>Nuclear membrane</p></div>
+			<div class="label" id="3"><p>Nuclear pores</p></div>
+			<div class="label" id="4"><p>Nucleolus</p></div>
+			<div class="label" id="5"><p>Chromatin</p></div>
+			<div class="label" id="6"><p>Cytoplasm</p></div>
+			<div class="label" id="7"><p>Mitochondrion</p></div>
+			<div class="label" id="8"><p>Vacuole</p></div>
+			<div class="label" id="9"><p>Endoplasmic reticulum</p></div>
+			<div class="label" id="10"><p>Golgi  body</p></div>
+			<div class="label" id="11"><p>Ribosomes</p></div>
+			<div class="label" id="12"><p>Lysosomes</p></div>
+			<div class="label" id="13"><p>Cell wall</p></div>
+			<div class="label" id="14"><p>Chloroplast</p></div>
+		</div>
+		
+	</div>
+	
+</div>
+
+<div id="footer">
+	
+	<img class="left" src="css/img/OUP_First_BS_282-01_smaller.png" alt="Oxford University Press South Africa" />
+	
+</div>
+
+</body>
+
+</html>
